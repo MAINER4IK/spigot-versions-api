@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-24T13:07:06.071Z",
+  "lastUpdated": "2026-12-08T13:50:37.900Z",
   "versions": {
     "1.10.2": {
       "version": "1.10.2",
@@ -742,10 +742,10 @@
       "version": "26.3",
       "javaVersion": 25,
       "buildToolsVersion": "39e62795554dcf6b62e922bc061705b3dc228f88",
-      "size": 85339610,
+      "size": 85339058,
       "filename": "craftbukkit-26.3.jar",
-      "timestamp": "2026-11-24T13:06:49.481Z",
-      "sourceFingerprint": "295f73171174b390730107f2b0c4c50b450eaeb2dfaef1a5939b01bffbcdbf30",
+      "timestamp": "2026-12-08T13:50:18.389Z",
+      "sourceFingerprint": "35ee4251619db78e77db38aac35976c849c220b292e7e33185f79e8fdee21a50",
       "releaseTag": "bukkit-026.003",
       "downloadUrl": "https://github.com/MAINER4IK/spigot-versions-api/releases/download/bukkit-026.003/craftbukkit-26.3.jar"
     }
