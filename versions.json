@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-24T13:24:02.484Z",
+  "lastUpdated": "2026-12-08T14:01:53.654Z",
   "versions": {
     "1.10.2": {
       "version": "1.10.2",
@@ -676,10 +676,10 @@
       "version": "26.3",
       "javaVersion": 25,
       "buildToolsVersion": "39e62795554dcf6b62e922bc061705b3dc228f88",
-      "size": 85667263,
+      "size": 85666727,
       "filename": "spigot-26.3.jar",
-      "timestamp": "2026-11-24T13:23:46.305Z",
-      "sourceFingerprint": "295f73171174b390730107f2b0c4c50b450eaeb2dfaef1a5939b01bffbcdbf30",
+      "timestamp": "2026-12-08T14:01:36.975Z",
+      "sourceFingerprint": "35ee4251619db78e77db38aac35976c849c220b292e7e33185f79e8fdee21a50",
       "releaseTag": "spigot-026.003",
       "downloadUrl": "https://github.com/MAINER4IK/spigot-versions-api/releases/download/spigot-026.003/spigot-26.3.jar"
     }
