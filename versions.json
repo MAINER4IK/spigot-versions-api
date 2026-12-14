@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T17:07:34.382Z",
+  "lastUpdated": "2026-12-14T18:41:33.176Z",
   "versions": {
     "1.10.2": {
       "version": "1.10.2",
@@ -687,10 +687,10 @@
       "version": "26.4",
       "javaVersion": 25,
       "buildToolsVersion": "08dde47dd893a67a1fda1e4c0b5d647b2542cdf0",
-      "size": 87546482,
+      "size": 87546530,
       "filename": "spigot-26.4.jar",
-      "timestamp": "2026-12-13T17:07:16.201Z",
-      "sourceFingerprint": "5d5646a5361b36ba5ed5bcca9d78c015283abc02dd6a6159284ad34e1bab7551",
+      "timestamp": "2026-12-14T18:41:15.185Z",
+      "sourceFingerprint": "d306fb0baf0cea262d71ca7a53a872b6852e8e9abc7f35eea25f0d8e0dd8c1ad",
       "releaseTag": "spigot-026.004",
       "downloadUrl": "https://github.com/MAINER4IK/spigot-versions-api/releases/download/spigot-026.004/spigot-26.4.jar"
     }
